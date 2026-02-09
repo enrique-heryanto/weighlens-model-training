@@ -1,0 +1,6 @@
+coffee
+flour
+milk
+oil
+sugar
+syrup
